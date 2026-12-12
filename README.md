@@ -6,7 +6,6 @@ Skills:  React.js · Golang · SQL · Docker · Next.js · Redux · TypeScript �
 ### My TechStack ...
 
 <a href="" target="_blank" title="ReactJS" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="ReactJS" width="30" height="30"/></a>&nbsp;&nbsp;
-<a href="https://react.dev/" target="_blank" title="ReactJS" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="ReactJS" width="30" height="30"/></a>&nbsp;&nbsp;
 <a href="https://go.dev/" target="_blank" title="Go / Golang" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg" alt="Go / Golang" width="30" height="30"/></a>&nbsp;&nbsp;
 <a href="https://www.postgresql.org/" target="_blank" title="SQL" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="SQL" width="30" height="30"/></a>&nbsp;&nbsp;
 <a href="https://www.docker.com/" target="_blank" title="Docker" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="Docker" width="30" height="30"/></a>&nbsp;&nbsp;
