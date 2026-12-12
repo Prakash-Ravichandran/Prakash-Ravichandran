@@ -1,6 +1,6 @@
 ## Hello👋 I'm Prakash Ravichandran
 
-I am a Frontend Developer from India 🇮🇳.</br>
+Full-Stack Developer with strong frontend foundations in React.js, Next.js, TypeScript, and modern web tooling, paired with backend and infrastructure skills in Golang, SQL, and Docker. Experienced in building end-to-end features across UI state, REST APIs, database queries, and reproducible container environments.</br>
 Skills:  React.js · Next.js · Redux · JavaScript · Typescript · Webpack · HTML · Cascading Style Sheets (CSS) · GitHub · REST APIs · 
 
 ### My TechStack ...
